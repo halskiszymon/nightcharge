@@ -19,10 +19,10 @@
   "seasonStartNotified": "2026",
   "seasonEndNotified": null,
   "lastCheck": {
-    "date": "2026-12-29",
-    "min48": 2.6,
-    "avg72": 4.998611111111111,
-    "reason": "3-day average 5.0 °C, inside the neutral band"
+    "date": "2026-12-31",
+    "min48": 1.7,
+    "avg72": 3.2208333333333328,
+    "reason": "3-day average 3.2 °C, inside the neutral band"
   },
   "keepalive": "2026-09-09"
 }
